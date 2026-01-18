@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: LikeService
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+  jackson:
+    default-property-inclusion: non_null
+server:
+  port: 8083
+
+service:
+    blog:
+      url: ${BLOG_SERVICE_URL}

@@ -1,0 +1,12 @@
+com\dat\backend\userservice\dto\UserDto$UserDtoBuilder.class
+com\dat\backend\userservice\UserServiceApplication.class
+com\dat\backend\userservice\entity\User.class
+com\dat\backend\userservice\dto\LoginDto$LoginDtoBuilder.class
+com\dat\backend\userservice\entity\User$UserBuilder.class
+com\dat\backend\userservice\dto\UserDto.class
+com\dat\backend\userservice\controller\UserController.class
+com\dat\backend\userservice\dto\CreateUserDto.class
+com\dat\backend\userservice\repository\UserRepository.class
+com\dat\backend\userservice\service\UserService.class
+com\dat\backend\userservice\dto\CreateUserDto$CreateUserDtoBuilder.class
+com\dat\backend\userservice\dto\LoginDto.class

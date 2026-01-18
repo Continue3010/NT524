@@ -1,0 +1,23 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: test-environment-argo
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: http://gitea-http.gitea.svc.cluster.local:3000/Microservices/infrastructure.git
+    targetRevision: main
+    path: test
+    directory:
+      recurse: true 
+  destination:  
+    server: https://A60E3A6A39B765BAE00B069F19C71A6F.gr7.ap-southeast-2.eks.amazonaws.com
+    namespace: test
+
+  syncPolicy:
+    syncOptions:
+    - CreateNamespace=true
+    automated:
+      prune: true
+      selfHeal: true
